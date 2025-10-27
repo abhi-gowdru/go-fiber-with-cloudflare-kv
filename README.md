@@ -19,7 +19,7 @@ This repository demonstrates how to build and run a simple Go Fiber application 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/go-fiber-with-cloudflare-kv.git
+git clone https://github.com/abhi-gowdru/go-fiber-with-cloudflare-kv.git
 cd go-fiber-with-cloudflare-kv
 ```
 
@@ -123,8 +123,4 @@ For major changes, please open an issue first to discuss what you’d like to ch
 
 ## License
 
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
-
----
-
-Would you like me to include a section showing **how to bind Cloudflare KV via API (using the REST API or `wrangler`)** for local testing? That would make the README more complete for developers trying to actually connect their KV namespace.
+This project is licensed under the Apache-2.0 license — see the [LICENSE](LICENSE) file for details.
