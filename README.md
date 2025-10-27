@@ -1,7 +1,3 @@
-Here’s a clean, professional **README.md** you can use for your GitHub repo **`go-fiber-with-cloudflare-kv`**:
-
----
-
 # go-fiber-with-cloudflare-kv
 
 A lightweight Go backend using the [Fiber](https://github.com/gofiber/fiber) web framework integrated with **Cloudflare KV (Key-Value storage)** for fast, globally distributed data access.
